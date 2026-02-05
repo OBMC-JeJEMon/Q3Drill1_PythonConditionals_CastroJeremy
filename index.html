@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Average Finder</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+      body{
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: #c8e9d2;
+
+      }
+      .container{
+        max-width: 300px;
+        margin: auto;
+        margin-top:250px;
+        background-color: #94cca5;
+        padding: 100px;
+        text-align: center;
+        color: white;
+        border-radius: 5px;
+      }
+
+    </style>
+</head>
+<body>
+   <div class="container">
+     <h2>Simple Average Finder</h2>
+     <input type="number" id="num1" placeholder="Enter First Grade"> <br><br>
+     <input type="number" id="num2" placeholder="Enter Second Grade"> <br><br>
+     <button py-click="Operation">Compute</button>
+     <p id="result"></p>
+     <p id="result2"></p>
+   </div>
+   <script type="py" src="main.py"></script>
+</body>
+</html>
